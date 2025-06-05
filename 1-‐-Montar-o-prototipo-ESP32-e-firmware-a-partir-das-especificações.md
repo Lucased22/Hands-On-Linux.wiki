@@ -1,0 +1,1 @@
+Tarefa 1 - Montar o prototipo ESP32 e firmware a partir das especificações
