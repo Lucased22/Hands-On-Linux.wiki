@@ -8,6 +8,8 @@ Este projeto tem como objetivo o desenvolvimento de um firmware para controle de
 - 1 LED (controlado por PWM)
 - 1 LDR (sensor de luminosidade)
 
+[Imagem do circuito montado](https://github.com/user-attachments/assets/739bc6e4-0d3a-48f9-a6a2-81212b6615d8)
+
 ### 💻 Ferramentas Utilizadas
 
 - **Arduino IDE** para desenvolvimento do firmware
