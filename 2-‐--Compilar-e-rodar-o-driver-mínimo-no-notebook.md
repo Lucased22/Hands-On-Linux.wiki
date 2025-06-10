@@ -55,7 +55,9 @@ Para monitorar as mensagens do kernel em tempo real, execute:
 sudo dmesg -w
 Conecte o dispositivo USB e verifique se a mensagem de conexão aparece.
 
+<br>
+### Autores da tarefa
 
-
-
-
+Bruno Rios
+<br>
+Lucas Araújo
